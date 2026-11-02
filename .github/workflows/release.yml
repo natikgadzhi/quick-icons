@@ -118,13 +118,12 @@ jobs:
             version "${version}"
             sha256 "${SHA256}"
 
-            url "https://github.com/natikgadzhi/quick-icons/releases/download/v#{version}/QuickIcons-#{version}.dmg",
-                verified: "github.com/natikgadzhi/quick-icons/"
+            url "https://github.com/natikgadzhi/quick-icons/releases/download/v#{version}/QuickIcons-#{version}.dmg"
             name "Quick Icons"
             desc "Compose and export macOS app icons from SwiftUI views"
             homepage "https://github.com/natikgadzhi/quick-icons"
 
-            depends_on macos: ">= :tahoe"
+            depends_on macos: :tahoe
 
             app "QuickIcons.app"
 
